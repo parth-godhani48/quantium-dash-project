@@ -1,0 +1,4 @@
+product,quantity,price,date,region
+pink morsel,10,$2.50,2021-01-10,North
+green morsel,5,$3.00,2021-01-10,South
+pink morsel,8,$2.50,2021-01-11,East
